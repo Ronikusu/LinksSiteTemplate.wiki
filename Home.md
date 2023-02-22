@@ -1,1 +1,1 @@
-Welcome to the LinksSiteTemplate wiki!
+#**please select your language/言語を選択してください。**
