@@ -1,4 +1,4 @@
-# **please select your language/言語を選択してください。**
+# **please select a language/言語を選択してください。**
 english:
     https://github.com/Ronikusu/LinksSiteTemplate/wiki/Home-(eng)
 
