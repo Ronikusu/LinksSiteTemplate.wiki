@@ -6,4 +6,4 @@
 
 2. If you use this, don't take credit for making this.
 
-3. We are looking for collaborators, so please contact us if you want to cooperate!
+3. We are looking for collaborators, so please contact me if you want to do so!
