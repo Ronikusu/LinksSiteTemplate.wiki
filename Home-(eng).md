@@ -2,7 +2,7 @@
 # **Note**
 [In extensive development, please suggest edits]
 # What you need to know:
-1. This is a template. Please feel free to use.
+1. This is a template. feel free to use it.
 
 2. If you use this, don't take credit for making this.
 
