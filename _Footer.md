@@ -1,1 +1,1 @@
-have a question? ask us on disscussions!
+have a question? ask us on discussions! go to the questions category, and make one there.
