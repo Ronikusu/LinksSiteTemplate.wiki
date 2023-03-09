@@ -1,8 +1,14 @@
-# **please select a language/言語を選択してください。**
-english:
-    https://github.com/Ronikusu/LinksSiteTemplate/wiki/Home-(eng)
+# Welcome to the LinksSiteTemplate wiki!
+# **Note**
+[In extensive development, please suggest edits]
+# What you need to know:
+1. This is a template. feel free to use it.
 
-***
+2. If you use this, don't take credit for making this.
 
-日本：
-   https://github.com/Ronikusu/LinksSiteTemplate/wiki/%E3%83%9B%E3%83%BC%E3%83%A0-(JP)
+3. We are looking for collaborators, so please contact me if you want to do so!
+
+# how to suggest an edit
+1. you can start a pull request.
+
+2. you can open an issue in issues in the issue section.
