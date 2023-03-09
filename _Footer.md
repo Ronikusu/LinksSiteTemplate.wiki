@@ -1,1 +1,1 @@
-have a question? ask us on discussions! go to the questions category, and make one there.
+have a question? ask us on discussions! go to the [questions category](https://github.com/Ronikusu/LinksSiteTemplate/discussions/categories/faq), and make one there.
